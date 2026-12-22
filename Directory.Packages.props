@@ -19,7 +19,7 @@
     <PackageVersion Include="Riok.Mapperly" Version="4.3.0" />
     <PackageVersion Include="PolySharp" Version="1.15.0" />
     <PackageVersion Include="Reqnroll.xunit.v3" Version="3.3.3" />
-    <PackageVersion Include="SharpCompress" Version="0.46.2" />
+    <PackageVersion Include="SharpCompress" Version="0.48.0" />
     <PackageVersion Include="System.Collections.Immutable" Version="10.0.3" />
     <PackageVersion Include="System.Text.Encoding.CodePages" Version="10.0.3" />
     <PackageVersion Include="System.IO.Hashing" Version="10.0.3" />
